@@ -1,0 +1,63 @@
+{
+  "captured_at_utc": "2026-12-05T18:26:39.276742+00:00",
+  "environment": "local",
+  "expected_status": 200,
+  "method": "GET",
+  "url": "http://127.0.0.1:8420/api/deployments/d07c9bb1-bfa3-48f6-ab10-eb73a2589365",
+  "request_body": null,
+  "http_status": 200,
+  "response": {
+    "id": "d07c9bb1-bfa3-48f6-ab10-eb73a2589365",
+    "created": "2026-12-05T18:20:34.212677Z",
+    "updated": "2026-12-05T18:20:34.210623Z",
+    "name": "telco-every-two-minutes",
+    "version": "f7bb9fd1cc2d2a1985543c5c847b482c",
+    "description": "None",
+    "flow_id": "896ed7e2-ccf6-4c89-ae8f-53e70163ba6e",
+    "paused": false,
+    "schedules": [
+      {
+        "id": "1b551974-c975-4bbb-a87a-08a24bb125fb",
+        "created": "2026-12-05T18:20:34.222107Z",
+        "updated": "2026-12-05T18:20:34.222125Z",
+        "deployment_id": "d07c9bb1-bfa3-48f6-ab10-eb73a2589365",
+        "schedule": {
+          "interval": 120.0,
+          "anchor_date": "2026-12-05T18:20:34.208870Z",
+          "timezone": "UTC"
+        },
+        "active": true,
+        "max_scheduled_runs": null,
+        "parameters": {},
+        "slug": null
+      }
+    ],
+    "concurrency_limit": null,
+    "global_concurrency_limit": null,
+    "concurrency_options": null,
+    "job_variables": {},
+    "parameters": {},
+    "tags": [],
+    "labels": {
+      "prefect.flow.id": "896ed7e2-ccf6-4c89-ae8f-53e70163ba6e"
+    },
+    "work_queue_name": null,
+    "work_queue_id": null,
+    "last_polled": "2026-12-05T18:26:28.482231Z",
+    "parameter_openapi_schema": {
+      "title": "Parameters",
+      "type": "object",
+      "properties": {}
+    },
+    "path": ".",
+    "pull_steps": [],
+    "entrypoint": "flow.py:churn_flow",
+    "storage_document_id": null,
+    "infrastructure_document_id": null,
+    "created_by": null,
+    "updated_by": null,
+    "work_pool_name": null,
+    "status": "READY",
+    "enforce_parameter_schema": true
+  }
+}

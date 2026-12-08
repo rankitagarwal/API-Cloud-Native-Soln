@@ -1,0 +1,166 @@
+{
+  "info": {
+    "name": "ABCD Telco Assignment APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8420/api"
+    },
+    {
+      "key": "deployment_id",
+      "value": ""
+    },
+    {
+      "key": "flow_id",
+      "value": ""
+    },
+    {
+      "key": "flow_run_id",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Deployment and schedule",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/deployments/{{deployment_id}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.collectionVariables.set('flow_id', pm.response.json().flow_id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Flow details",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/flows/{{flow_id}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Latest completed run",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/flow_runs/filter",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"deployments\": {\n    \"id\": {\n      \"any_\": [\n        \"{{deployment_id}}\"\n      ]\n    }\n  },\n  \"flow_runs\": {\n    \"state\": {\n      \"type\": {\n        \"any_\": [\n          \"COMPLETED\"\n        ]\n      }\n    }\n  },\n  \"sort\": \"START_TIME_DESC\",\n  \"limit\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.json().length) pm.collectionVariables.set('flow_run_id', pm.response.json()[0].id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Run logs",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/logs/filter",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"logs\": {\n    \"flow_run_id\": {\n      \"any_\": [\n        \"{{flow_run_id}}\"\n      ]\n    }\n  },\n  \"sort\": \"TIMESTAMP_ASC\",\n  \"limit\": 30\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Not found status check",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/flows/00000000-0000-0000-0000-000000000000",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

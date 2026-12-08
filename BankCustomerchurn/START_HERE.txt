@@ -1,0 +1,75 @@
+TELECOM CUSTOMER CHURN ANALYSIS — GROUP ABCD
+
+OPEN FIRST
+  submission/ABCD.pdf          Report (PDF)
+  submission/ABCD.docx         Editable report
+  submission/dashboard.html   Offline results/evidence viewer
+  submission/Local_Demo.mp4    Captioned local demonstration
+  submission/Postman_Collection.json
+
+COMPLETION STATUS
+  Data pipeline, preprocessing, charts, model importance, local scheduler and API
+  checks are executed and evidenced. Cloud setup was OMITTED AS REQUESTED.
+  ABCD identities are intentional placeholders. Actual member contributions
+  must be confirmed. The local video does not demonstrate a cloud deployment.
+  Do not describe this package as a fully verified cloud submission yet.
+
+SHARE
+  Share Telco_Assignment_ABCD.zip from this directory. It contains the code,
+  original CSV, outputs, report, video and instructions. It excludes environment
+  caches, local databases and credentials. Python packages are recreated from
+  requirements files; .venv is specific to the originating computer.
+
+RUN ON ANOTHER MAC / LINUX MACHINE
+  1. Install Python 3.10+ (Python 3.12 recommended).
+  2. Extract the archive and open a terminal in the telco-churn folder.
+  3. Run: bash setup.sh
+  4. Run: bash run.sh local
+  Results are written to outputs/. No dataset account is required.
+  On Windows use WSL, or create .venv with Python and run pipeline.py directly.
+
+REPEAT THE LOCAL TWO-MINUTE DEMO
+  Terminal 1: bash run.sh server
+  Terminal 2: bash run.sh local-serve
+  Terminal 3: bash run.sh evidence
+  Open http://127.0.0.1:8420 in a browser. Leave server and runner active while
+  collecting evidence. Stop each process with Ctrl+C when finished.
+
+OPTIONAL FUTURE WORK: COMPLETE THE CLOUD REQUIREMENT (OMITTED FROM THIS PACKAGE)
+  1. Create/sign into https://app.prefect.cloud and select a workspace.
+  2. Run: bash run.sh login
+  3. Run: bash run.sh once
+  4. Run: bash run.sh serve
+     This initially executes on your computer with cloud monitoring.
+  5. For cloud-hosted execution, copy the project to an existing cloud VM with
+     Docker Compose. Copy .env.example to .env and enter the workspace API URL
+     and API key locally. Do not share .env.
+  6. Run on that VM: docker compose up --build -d
+     This can use paid resources; no VM or paid service is created by this package.
+  7. Verify at least three completed cloud-monitored scheduled runs. Capture the
+     cloud dashboard, active 120-second schedule, task logs and summary artifact.
+  8. Export PREFECT_API_URL and PREFECT_API_KEY locally. Run api_demo.py with the
+     actual cloud deployment UUID. See README.md for hidden key input syntax.
+     Cloud JSON evidence goes into outputs/api/cloud/.
+  9. Add the cloud evidence to the report/video and remove the pending-cloud
+     wording only after actual verification. The current builder labels local
+     evidence explicitly; do not relabel local screenshots as cloud screenshots.
+
+FINALIZE GROUP DETAILS
+  Edit group_details.json with your group ID, member IDs/names and each person's
+  actual contribution. Two entries are supplied; add entries for a group of 3-4.
+  To rebuild the Word report, install requirements-report.txt, then run:
+    .venv/bin/python build_materials.py --report
+  Save/export the final DOCX as PDF in Word if the bundled renderer is unavailable.
+  Rename the final report to your real group ID before uploading.
+
+SUBMIT
+  Upload ONE <groupid>.docx or <groupid>.pdf for the group to the course portal.
+  Upload the final demonstration video to the course's shared Google Drive.
+  The exact deadline is not printed in the brief; check the course portal.
+
+REPRODUCIBILITY
+  requirements-lock.txt pins the verified core environment. Some transitive
+  wheels are platform specific, so other operating systems may need the bounded
+  requirements.txt instead. data/ contains the original public CSV. All derived
+  tables/charts and API request/response evidence are retained in outputs/.

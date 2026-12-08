@@ -1,0 +1,46 @@
+{
+  "balanced_accuracy": 0.7569738303753649,
+  "accuracy": 0.7558552164655784,
+  "majority_baseline_accuracy": 0.7345635202271115,
+  "majority_baseline_balanced_accuracy": 0.5,
+  "confusion_matrix_labels_No_Yes": [
+    [
+      781,
+      254
+    ],
+    [
+      90,
+      284
+    ]
+  ],
+  "training_rows": 5634,
+  "test_rows": 1409,
+  "classification_report": {
+    "0": {
+      "precision": 0.8966704936854191,
+      "recall": 0.7545893719806763,
+      "f1-score": 0.8195173137460651,
+      "support": 1035.0
+    },
+    "1": {
+      "precision": 0.5278810408921933,
+      "recall": 0.7593582887700535,
+      "f1-score": 0.6228070175438597,
+      "support": 374.0
+    },
+    "accuracy": 0.7558552164655784,
+    "macro avg": {
+      "precision": 0.7122757672888063,
+      "recall": 0.7569738303753649,
+      "f1-score": 0.7211621656449624,
+      "support": 1409.0
+    },
+    "weighted avg": {
+      "precision": 0.7987803195586154,
+      "recall": 0.7558552164655784,
+      "f1-score": 0.7673032251870694,
+      "support": 1409.0
+    }
+  },
+  "method": "Held-out permutation importance; 80/20 stratified split"
+}

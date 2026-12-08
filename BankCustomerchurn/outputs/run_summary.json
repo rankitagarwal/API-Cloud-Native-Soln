@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-12-05T18:46:35.376523+00:00",
+  "rows": 7043,
+  "source_columns": 21,
+  "missing_numeric_cells_before": 11,
+  "missing_cells_after": 0,
+  "duplicate_customer_ids_removed": 0,
+  "churn_rate_percent": 26.54,
+  "test_balanced_accuracy": 0.757,
+  "duration_seconds": 1.28
+}

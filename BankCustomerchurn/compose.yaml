@@ -1,0 +1,9 @@
+services:
+  pipeline:
+    build: .
+    restart: unless-stopped
+    environment:
+      PREFECT_API_URL: ${PREFECT_API_URL:?Set the Prefect Cloud workspace API URL}
+      PREFECT_API_KEY: ${PREFECT_API_KEY:?Set your Prefect Cloud API key}
+    volumes:
+      - ./outputs:/app/outputs

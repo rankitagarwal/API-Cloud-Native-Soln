@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Data Quality and Transformations</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#172b3a;font:16px Arial,sans-serif}
+header{background:#12384b;color:white;padding:28px 44px}header p{color:#d3e5ec}
+main{max-width:1320px;margin:auto;padding:24px 32px}h1{font-size:30px;margin:0 0 8px}
+h2{font-size:22px;margin-top:0}.notice{background:#fff3d9;padding:14px;border-left:5px solid #b4770b;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.metrics{grid-template-columns:repeat(4,1fr)}
+.card{background:white;border:1px solid #dbe2e8;border-radius:8px;padding:20px;margin-bottom:20px}
+.metric strong{display:block;font-size:30px;color:#126175;margin:10px 0}.metric span{color:#4b616f}
+img{max-width:100%;display:block;margin:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e1e6eb;vertical-align:top}th{background:#edf3f5}
+code,pre{font:14px Consolas,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7f9;padding:16px;border-radius:5px}
+.ok{color:#106b45;font-weight:bold}.pending{color:#895805}nav{margin:20px 0}nav a{margin-right:20px;color:#126175}
+.response{max-height:490px;overflow:auto}.small{font-size:13px;color:#536c79}.chart{break-inside:avoid}
+@media(max-width:800px){.grid,.metrics{grid-template-columns:1fr}main{padding:16px}header{padding:22px}}
+</style><header><h1>Data Quality and Transformations</h1><p>AIMLCZG549 Assignment I — Group ABCD</p></header><main><div class="notice">Actual local pipeline outputs. All values below are read from generated CSV and JSON files.</div><div class="grid metrics"><div class="card metric"><span>Rows</span><strong>7043</strong></div><div class="card metric"><span>Missing before</span><strong>11</strong></div><div class="card metric"><span>Missing after</span><strong>0</strong></div><div class="card metric"><span>Encoded EDA features</span><strong>50</strong></div></div><div class="card"><h2>Numeric transformations</h2><table><tr><th>Feature</th><th>Before</th><th>After</th><th>Normalized minimum</th><th>Normalized maximum</th></tr><tr><td>tenure</td><td>int64</td><td>int64</td><td>0.0</td><td>1.0</td></tr><tr><td>MonthlyCharges</td><td>float64</td><td>float64</td><td>0.0</td><td>1.0</td></tr><tr><td>TotalCharges</td><td>object</td><td>float64</td><td>0.0</td><td>1.0</td></tr></table><p>Imputation: numeric median. Tenure bins: 0–12, 13–24, 25–48 and 49+ months.</p></div><div class="card"><h2>One-hot encoding preview</h2><p>First 12 generated column names (complete preview is included as CSV):</p><pre>tenure, MonthlyCharges, TotalCharges, gender_Female, gender_Male, SeniorCitizen_0, SeniorCitizen_1, Partner_No, Partner_Yes, Dependents_No, Dependents_Yes, PhoneService_No</pre><p>Predictive preprocessing is fitted on training records only; the EDA-normalized CSV is kept separate.</p></div></main></html>

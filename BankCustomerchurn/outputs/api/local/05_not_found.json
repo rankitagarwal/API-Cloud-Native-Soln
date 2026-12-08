@@ -1,0 +1,12 @@
+{
+  "captured_at_utc": "2026-12-05T18:26:39.292302+00:00",
+  "environment": "local",
+  "expected_status": 404,
+  "method": "GET",
+  "url": "http://127.0.0.1:8420/api/flows/00000000-0000-0000-0000-000000000000",
+  "request_body": null,
+  "http_status": 404,
+  "response": {
+    "detail": "Flow not found"
+  }
+}

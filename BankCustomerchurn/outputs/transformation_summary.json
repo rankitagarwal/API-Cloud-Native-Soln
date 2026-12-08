@@ -1,0 +1,23 @@
+{
+  "imputation": "Median of observed values for EDA; model fits medians on training split only",
+  "total_charges_eda_median": 1397.475,
+  "normalization": "MinMaxScaler: (x - min) / (max - min)",
+  "normalized_minima": {
+    "tenure": 0.0,
+    "MonthlyCharges": 0.0,
+    "TotalCharges": 0.0
+  },
+  "normalized_maxima": {
+    "tenure": 1.0,
+    "MonthlyCharges": 0.9999999999999999,
+    "TotalCharges": 0.9999999999999999
+  },
+  "encoded_feature_count": 50,
+  "bin_boundaries_months": [
+    0,
+    12,
+    24,
+    48,
+    "49+"
+  ]
+}

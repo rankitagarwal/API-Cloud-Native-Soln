@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Built-in API evidence</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#172b3a;font:16px Arial,sans-serif}
+header{background:#12384b;color:white;padding:28px 44px}header p{color:#d3e5ec}
+main{max-width:1320px;margin:auto;padding:24px 32px}h1{font-size:30px;margin:0 0 8px}
+h2{font-size:22px;margin-top:0}.notice{background:#fff3d9;padding:14px;border-left:5px solid #b4770b;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.metrics{grid-template-columns:repeat(4,1fr)}
+.card{background:white;border:1px solid #dbe2e8;border-radius:8px;padding:20px;margin-bottom:20px}
+.metric strong{display:block;font-size:30px;color:#126175;margin:10px 0}.metric span{color:#4b616f}
+img{max-width:100%;display:block;margin:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e1e6eb;vertical-align:top}th{background:#edf3f5}
+code,pre{font:14px Consolas,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7f9;padding:16px;border-radius:5px}
+.ok{color:#106b45;font-weight:bold}.pending{color:#895805}nav{margin:20px 0}nav a{margin-right:20px;color:#126175}
+.response{max-height:490px;overflow:auto}.small{font-size:13px;color:#536c79}.chart{break-inside:avoid}
+@media(max-width:800px){.grid,.metrics{grid-template-columns:1fr}main{padding:16px}header{padding:22px}}
+</style><header><h1>Built-in API evidence</h1><p>AIMLCZG549 Assignment I — Group ABCD</p></header><main><div class="notice">Actual local Prefect API evidence. Cloud deployment was omitted as requested.</div><div class="card"><h2>01_deployment_and_schedule</h2><p><b>GET http://127.0.0.1:8420/api/deployments/d07c9bb1-bfa3-48f6-ab10-eb73a2589365</b></p><p class="ok">HTTP 200 — expected 200</p><p class="small">Captured 2026-12-05T18:26:39.276742+00:00</p><div class="grid"><section><h3>Request body</h3><pre>null</pre></section><section><h3>Actual response: selected fields</h3><pre class="response">{
+  &quot;id&quot;: &quot;d07c9bb1-bfa3-48f6-ab10-eb73a2589365&quot;,
+  &quot;name&quot;: &quot;telco-every-two-minutes&quot;,
+  &quot;flow_id&quot;: &quot;896ed7e2-ccf6-4c89-ae8f-53e70163ba6e&quot;,
+  &quot;paused&quot;: false,
+  &quot;schedules&quot;: [
+    {
+      &quot;active&quot;: true,
+      &quot;schedule&quot;: {
+        &quot;interval&quot;: 120.0,
+        &quot;anchor_date&quot;: &quot;2026-12-05T18:20:34.208870Z&quot;,
+        &quot;timezone&quot;: &quot;UTC&quot;
+      }
+    }
+  ]
+}</pre></section></div><details><summary>Complete saved JSON response</summary><pre>{
+  &quot;id&quot;: &quot;d07c9bb1-bfa3-48f6-ab10-eb73a2589365&quot;,
+  &quot;created&quot;: &quot;2026-12-05T18:20:34.212677Z&quot;,
+  &quot;updated&quot;: &quot;2026-12-05T18:20:34.210623Z&quot;,
+  &quot;name&quot;: &quot;telco-every-two-minutes&quot;,
+  &quot;version&quot;: &quot;f7bb9fd1cc2d2a1985543c5c847b482c&quot;,
+  &quot;description&quot;: &quot;None&quot;,
+  &quot;flow_id&quot;: &quot;896ed7e2-ccf6-4c89-ae8f-53e70163ba6e&quot;,
+  &quot;paused&quot;: false,
+  &quot;schedules&quot;: [
+    {
+      &quot;id&quot;: &quot;1b551974-c975-4bbb-a87a-08a24bb125fb&quot;,
+      &quot;created&quot;: &quot;2026-12-05T18:20:34.222107Z&quot;,
+      &quot;updated&quot;: &quot;2026-12-05T18:20:34.222125Z&quot;,
+      &quot;deployment_id&quot;: &quot;d07c9bb1-bfa3-48f6-ab10-eb73a2589365&quot;,
+      &quot;schedule&quot;: {
+        &quot;interval&quot;: 120.0,
+        &quot;anchor_date&quot;: &quot;2026-12-05T18:20:34.208870Z&quot;,
+        &quot;timezone&quot;: &quot;UTC&quot;
+      },
+      &quot;active&quot;: true,
+      &quot;max_scheduled_runs&quot;: null,
+      &quot;parameters&quot;: {},
+      &quot;slug&quot;: null
+    }
+  ],
+  &quot;concurrency_limit&quot;: null,
+  &quot;global_concurrency_limit&quot;: null,
+  &quot;concurrency_options&quot;: null,
+  &quot;job_variables&quot;: {},
+  &quot;parameters&quot;: {},
+  &quot;tags&quot;: [],
+  &quot;labels&quot;: {
+    &quot;prefect.flow.id&quot;: &quot;896ed7e2-ccf6-4c89-ae8f-53e70163ba6e&quot;
+  },
+  &quot;work_queue_name&quot;: null,
+  &quot;work_queue_id&quot;: null,
+  &quot;last_polled&quot;: &quot;2026-12-05T18:26:28.482231Z&quot;,
+  &quot;parameter_openapi_schema&quot;: {
+    &quot;title&quot;: &quot;Parameters&quot;,
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {}
+  },
+  &quot;path&quot;: &quot;.&quot;,
+  &quot;pull_steps&quot;: [],
+  &quot;entrypoint&quot;: &quot;flow.py:churn_flow&quot;,
+  &quot;storage_document_id&quot;: null,
+  &quot;infrastructure_document_id&quot;: null,
+  &quot;created_by&quot;: null,
+  &quot;updated_by&quot;: null,
+  &quot;work_pool_name&quot;: null,
+  &quot;status&quot;: &quot;READY&quot;,
+  &quot;enforce_parameter_schema&quot;: true
+}</pre></details></div></main></html>

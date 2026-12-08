@@ -1,0 +1,105 @@
+{
+  "captured_at_utc": "2026-12-05T18:26:39.289388+00:00",
+  "environment": "local",
+  "expected_status": 200,
+  "method": "POST",
+  "url": "http://127.0.0.1:8420/api/logs/filter",
+  "request_body": {
+    "logs": {
+      "flow_run_id": {
+        "any_": [
+          "01a2476f-bc13-7a5b-8996-90ee87c57630"
+        ]
+      }
+    },
+    "sort": "TIMESTAMP_ASC",
+    "limit": 30
+  },
+  "http_status": 200,
+  "response": [
+    {
+      "id": "01a24775-3e5d-77f3-8f91-77863b3b7c88",
+      "created": "2026-12-05T18:26:35.742612Z",
+      "updated": "2026-12-05T18:26:35.742632Z",
+      "name": "prefect.flow_runs",
+      "level": 20,
+      "message": "Beginning flow run 'discerning-ape' for flow 'telco-churn-analysis'",
+      "timestamp": "2026-12-05T18:26:34.158971Z",
+      "flow_run_id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+      "task_run_id": null,
+      "worker_id": null
+    },
+    {
+      "id": "01a24775-3e5d-78a3-a0d1-7500d7e863c9",
+      "created": "2026-12-05T18:26:35.742637Z",
+      "updated": "2026-12-05T18:26:35.742641Z",
+      "name": "prefect.task_runs",
+      "level": 20,
+      "message": "Finished in state Completed()",
+      "timestamp": "2026-12-05T18:26:34.206918Z",
+      "flow_run_id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+      "task_run_id": "01a24775-384a-77fa-9da6-41e499d06ebf",
+      "worker_id": null
+    },
+    {
+      "id": "01a24775-3e5d-7770-8dd8-180f8db066a2",
+      "created": "2026-12-05T18:26:35.742644Z",
+      "updated": "2026-12-05T18:26:35.742648Z",
+      "name": "prefect.task_runs",
+      "level": 20,
+      "message": "Finished in state Completed()",
+      "timestamp": "2026-12-05T18:26:34.332304Z",
+      "flow_run_id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+      "task_run_id": "01a24775-3860-7f53-95c0-c7a94af7ecfd",
+      "worker_id": null
+    },
+    {
+      "id": "01a24775-3e5d-7c0d-bf79-682e22cf5f5a",
+      "created": "2026-12-05T18:26:35.742651Z",
+      "updated": "2026-12-05T18:26:35.742655Z",
+      "name": "prefect.task_runs",
+      "level": 20,
+      "message": "Finished in state Completed()",
+      "timestamp": "2026-12-05T18:26:35.013824Z",
+      "flow_run_id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+      "task_run_id": "01a24775-38dd-7f5e-9d31-6eb7076634c1",
+      "worker_id": null
+    },
+    {
+      "id": "01a24775-3e5d-7bd0-b6ae-18007d4ec538",
+      "created": "2026-12-05T18:26:35.742658Z",
+      "updated": "2026-12-05T18:26:35.742662Z",
+      "name": "prefect.task_runs",
+      "level": 20,
+      "message": "Finished in state Completed()",
+      "timestamp": "2026-12-05T18:26:35.696892Z",
+      "flow_run_id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+      "task_run_id": "01a24775-3b87-7058-aa1a-2090336dc09d",
+      "worker_id": null
+    },
+    {
+      "id": "01a24775-3e5d-7604-8666-322b2d0deada",
+      "created": "2026-12-05T18:26:35.742665Z",
+      "updated": "2026-12-05T18:26:35.742668Z",
+      "name": "prefect.flow_runs",
+      "level": 20,
+      "message": "{'generated_at_utc': '2026-12-05T18:26:35.697277+00:00', 'rows': 7043, 'source_columns': 21, 'missing_numeric_cells_before': 11, 'missing_cells_after': 0, 'duplicate_customer_ids_removed': 0, 'churn_rate_percent': 26.54, 'test_balanced_accuracy': 0.757, 'duration_seconds': 1.54}",
+      "timestamp": "2026-12-05T18:26:35.714737Z",
+      "flow_run_id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+      "task_run_id": null,
+      "worker_id": null
+    },
+    {
+      "id": "01a24775-3e5d-7695-b00a-9a65fc5f94af",
+      "created": "2026-12-05T18:26:35.742672Z",
+      "updated": "2026-12-05T18:26:35.742675Z",
+      "name": "prefect.flow_runs",
+      "level": 20,
+      "message": "Finished in state Completed()",
+      "timestamp": "2026-12-05T18:26:35.734327Z",
+      "flow_run_id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+      "task_run_id": null,
+      "worker_id": null
+    }
+  ]
+}

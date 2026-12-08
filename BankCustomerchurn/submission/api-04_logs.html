@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Built-in API evidence</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#172b3a;font:16px Arial,sans-serif}
+header{background:#12384b;color:white;padding:28px 44px}header p{color:#d3e5ec}
+main{max-width:1320px;margin:auto;padding:24px 32px}h1{font-size:30px;margin:0 0 8px}
+h2{font-size:22px;margin-top:0}.notice{background:#fff3d9;padding:14px;border-left:5px solid #b4770b;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.metrics{grid-template-columns:repeat(4,1fr)}
+.card{background:white;border:1px solid #dbe2e8;border-radius:8px;padding:20px;margin-bottom:20px}
+.metric strong{display:block;font-size:30px;color:#126175;margin:10px 0}.metric span{color:#4b616f}
+img{max-width:100%;display:block;margin:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e1e6eb;vertical-align:top}th{background:#edf3f5}
+code,pre{font:14px Consolas,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7f9;padding:16px;border-radius:5px}
+.ok{color:#106b45;font-weight:bold}.pending{color:#895805}nav{margin:20px 0}nav a{margin-right:20px;color:#126175}
+.response{max-height:490px;overflow:auto}.small{font-size:13px;color:#536c79}.chart{break-inside:avoid}
+@media(max-width:800px){.grid,.metrics{grid-template-columns:1fr}main{padding:16px}header{padding:22px}}
+</style><header><h1>Built-in API evidence</h1><p>AIMLCZG549 Assignment I — Group ABCD</p></header><main><div class="notice">Actual local Prefect API evidence. Cloud deployment was omitted as requested.</div><div class="card"><h2>04_logs</h2><p><b>POST http://127.0.0.1:8420/api/logs/filter</b></p><p class="ok">HTTP 200 — expected 200</p><p class="small">Captured 2026-12-05T18:26:39.289388+00:00</p><div class="grid"><section><h3>Request body</h3><pre>{
+  &quot;logs&quot;: {
+    &quot;flow_run_id&quot;: {
+      &quot;any_&quot;: [
+        &quot;01a2476f-bc13-7a5b-8996-90ee87c57630&quot;
+      ]
+    }
+  },
+  &quot;sort&quot;: &quot;TIMESTAMP_ASC&quot;,
+  &quot;limit&quot;: 30
+}</pre></section><section><h3>Actual response: selected fields</h3><pre class="response">[
+  {
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:34.158971Z&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Beginning flow run &#x27;discerning-ape&#x27; for flow &#x27;telco-churn-analysis&#x27;&quot;
+  },
+  {
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:34.206918Z&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;
+  },
+  {
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:34.332304Z&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;
+  },
+  {
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:35.013824Z&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;
+  },
+  {
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:35.696892Z&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;
+  }
+]</pre></section></div><details><summary>Complete saved JSON response</summary><pre>[
+  {
+    &quot;id&quot;: &quot;01a24775-3e5d-77f3-8f91-77863b3b7c88&quot;,
+    &quot;created&quot;: &quot;2026-12-05T18:26:35.742612Z&quot;,
+    &quot;updated&quot;: &quot;2026-12-05T18:26:35.742632Z&quot;,
+    &quot;name&quot;: &quot;prefect.flow_runs&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Beginning flow run &#x27;discerning-ape&#x27; for flow &#x27;telco-churn-analysis&#x27;&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:34.158971Z&quot;,
+    &quot;flow_run_id&quot;: &quot;01a2476f-bc13-7a5b-8996-90ee87c57630&quot;,
+    &quot;task_run_id&quot;: null,
+    &quot;worker_id&quot;: null
+  },
+  {
+    &quot;id&quot;: &quot;01a24775-3e5d-78a3-a0d1-7500d7e863c9&quot;,
+    &quot;created&quot;: &quot;2026-12-05T18:26:35.742637Z&quot;,
+    &quot;updated&quot;: &quot;2026-12-05T18:26:35.742641Z&quot;,
+    &quot;name&quot;: &quot;prefect.task_runs&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:34.206918Z&quot;,
+    &quot;flow_run_id&quot;: &quot;01a2476f-bc13-7a5b-8996-90ee87c57630&quot;,
+    &quot;task_run_id&quot;: &quot;01a24775-384a-77fa-9da6-41e499d06ebf&quot;,
+    &quot;worker_id&quot;: null
+  },
+  {
+    &quot;id&quot;: &quot;01a24775-3e5d-7770-8dd8-180f8db066a2&quot;,
+    &quot;created&quot;: &quot;2026-12-05T18:26:35.742644Z&quot;,
+    &quot;updated&quot;: &quot;2026-12-05T18:26:35.742648Z&quot;,
+    &quot;name&quot;: &quot;prefect.task_runs&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:34.332304Z&quot;,
+    &quot;flow_run_id&quot;: &quot;01a2476f-bc13-7a5b-8996-90ee87c57630&quot;,
+    &quot;task_run_id&quot;: &quot;01a24775-3860-7f53-95c0-c7a94af7ecfd&quot;,
+    &quot;worker_id&quot;: null
+  },
+  {
+    &quot;id&quot;: &quot;01a24775-3e5d-7c0d-bf79-682e22cf5f5a&quot;,
+    &quot;created&quot;: &quot;2026-12-05T18:26:35.742651Z&quot;,
+    &quot;updated&quot;: &quot;2026-12-05T18:26:35.742655Z&quot;,
+    &quot;name&quot;: &quot;prefect.task_runs&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:35.013824Z&quot;,
+    &quot;flow_run_id&quot;: &quot;01a2476f-bc13-7a5b-8996-90ee87c57630&quot;,
+    &quot;task_run_id&quot;: &quot;01a24775-38dd-7f5e-9d31-6eb7076634c1&quot;,
+    &quot;worker_id&quot;: null
+  },
+  {
+    &quot;id&quot;: &quot;01a24775-3e5d-7bd0-b6ae-18007d4ec538&quot;,
+    &quot;created&quot;: &quot;2026-12-05T18:26:35.742658Z&quot;,
+    &quot;updated&quot;: &quot;2026-12-05T18:26:35.742662Z&quot;,
+    &quot;name&quot;: &quot;prefect.task_runs&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:35.696892Z&quot;,
+    &quot;flow_run_id&quot;: &quot;01a2476f-bc13-7a5b-8996-90ee87c57630&quot;,
+    &quot;task_run_id&quot;: &quot;01a24775-3b87-7058-aa1a-2090336dc09d&quot;,
+    &quot;worker_id&quot;: null
+  },
+  {
+    &quot;id&quot;: &quot;01a24775-3e5d-7604-8666-322b2d0deada&quot;,
+    &quot;created&quot;: &quot;2026-12-05T18:26:35.742665Z&quot;,
+    &quot;updated&quot;: &quot;2026-12-05T18:26:35.742668Z&quot;,
+    &quot;name&quot;: &quot;prefect.flow_runs&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;{&#x27;generated_at_utc&#x27;: &#x27;2026-12-05T18:26:35.697277+00:00&#x27;, &#x27;rows&#x27;: 7043, &#x27;source_columns&#x27;: 21, &#x27;missing_numeric_cells_before&#x27;: 11, &#x27;missing_cells_after&#x27;: 0, &#x27;duplicate_customer_ids_removed&#x27;: 0, &#x27;churn_rate_percent&#x27;: 26.54, &#x27;test_balanced_accuracy&#x27;: 0.757, &#x27;duration_seconds&#x27;: 1.54}&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:35.714737Z&quot;,
+    &quot;flow_run_id&quot;: &quot;01a2476f-bc13-7a5b-8996-90ee87c57630&quot;,
+    &quot;task_run_id&quot;: null,
+    &quot;worker_id&quot;: null
+  },
+  {
+    &quot;id&quot;: &quot;01a24775-3e5d-7695-b00a-9a65fc5f94af&quot;,
+    &quot;created&quot;: &quot;2026-12-05T18:26:35.742672Z&quot;,
+    &quot;updated&quot;: &quot;2026-12-05T18:26:35.742675Z&quot;,
+    &quot;name&quot;: &quot;prefect.flow_runs&quot;,
+    &quot;level&quot;: 20,
+    &quot;message&quot;: &quot;Finished in state Completed()&quot;,
+    &quot;timestamp&quot;: &quot;2026-12-05T18:26:35.734327Z&quot;,
+    &quot;flow_run_id&quot;: &quot;01a2476f-bc13-7a5b-8996-90ee87c57630&quot;,
+    &quot;task_run_id&quot;: null,
+    &quot;worker_id&quot;: null
+  }
+]</pre></details></div></main></html>

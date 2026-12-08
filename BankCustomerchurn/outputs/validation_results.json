@@ -1,0 +1,52 @@
+{
+  "verification_environment": "local",
+  "cloud_verified": false,
+  "cloud_omitted_at_user_request": true,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "Source records preserved",
+      "passed": true,
+      "detail": "7,043 unique customer IDs; no unexplained row loss"
+    },
+    {
+      "check": "Missing numeric values handled",
+      "passed": true,
+      "detail": "11 original numeric blanks; zero missing cells after cleaning"
+    },
+    {
+      "check": "Normalization bounds",
+      "passed": true,
+      "detail": "All normalized numeric values finite and within [0, 1]"
+    },
+    {
+      "check": "Tenure bins cover input",
+      "passed": true,
+      "detail": "All records belong to one of four tenure groups"
+    },
+    {
+      "check": "Model split accounting",
+      "passed": true,
+      "detail": "Train/test sizes and confusion-matrix totals reconcile"
+    },
+    {
+      "check": "Chart outputs",
+      "passed": true,
+      "detail": "Seven actual EDA/importance PNGs"
+    },
+    {
+      "check": "Real automatic schedule",
+      "passed": true,
+      "detail": "At least three completed automatic runs; expected starts spaced 120 seconds apart"
+    },
+    {
+      "check": "Actual API success and error status",
+      "passed": true,
+      "detail": "Four HTTP 200 reads and one deliberate HTTP 404"
+    }
+  ],
+  "remaining_user_edits": [
+    "Replace ABCD group/member identities",
+    "Confirm actual member contributions"
+  ]
+}

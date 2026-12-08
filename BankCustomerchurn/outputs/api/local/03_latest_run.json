@@ -1,0 +1,112 @@
+{
+  "captured_at_utc": "2026-12-05T18:26:39.285291+00:00",
+  "environment": "local",
+  "expected_status": 200,
+  "method": "POST",
+  "url": "http://127.0.0.1:8420/api/flow_runs/filter",
+  "request_body": {
+    "deployments": {
+      "id": {
+        "any_": [
+          "d07c9bb1-bfa3-48f6-ab10-eb73a2589365"
+        ]
+      }
+    },
+    "sort": "START_TIME_DESC",
+    "limit": 1,
+    "flow_runs": {
+      "state": {
+        "type": {
+          "any_": [
+            "COMPLETED"
+          ]
+        }
+      }
+    }
+  },
+  "http_status": 200,
+  "response": [
+    {
+      "id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+      "created": "2026-12-05T18:20:34.711354Z",
+      "updated": "2026-12-05T18:26:35.724000Z",
+      "name": "discerning-ape",
+      "flow_id": "896ed7e2-ccf6-4c89-ae8f-53e70163ba6e",
+      "state_id": "01a24775-3e48-7328-a84e-174a61970eec",
+      "deployment_id": "d07c9bb1-bfa3-48f6-ab10-eb73a2589365",
+      "deployment_version": "f7bb9fd1cc2d2a1985543c5c847b482c",
+      "work_queue_id": null,
+      "work_queue_name": null,
+      "flow_version": "f7bb9fd1cc2d2a1985543c5c847b482c",
+      "parameters": {},
+      "idempotency_key": "scheduled d07c9bb1-bfa3-48f6-ab10-eb73a2589365 1b551974-c975-4bbb-a87a-08a24bb125fb 2026-12-05 18:26:34.208870+00:00",
+      "context": {},
+      "empirical_policy": {
+        "max_retries": 0,
+        "retry_delay_seconds": 0.0,
+        "retries": 0,
+        "retry_delay": 0,
+        "pause_keys": [],
+        "resuming": false,
+        "retry_type": null
+      },
+      "tags": [
+        "auto-scheduled"
+      ],
+      "labels": {
+        "prefect.flow.id": "896ed7e2-ccf6-4c89-ae8f-53e70163ba6e",
+        "prefect.deployment.id": "d07c9bb1-bfa3-48f6-ab10-eb73a2589365"
+      },
+      "parent_task_run_id": null,
+      "state_type": "COMPLETED",
+      "state_name": "Completed",
+      "run_count": 1,
+      "expected_start_time": "2026-12-05T18:26:34.208870Z",
+      "next_scheduled_start_time": null,
+      "start_time": "2026-12-05T18:26:34.129341Z",
+      "end_time": "2026-12-05T18:26:35.720363Z",
+      "total_run_time": 1.591022,
+      "estimated_run_time": 1.591022,
+      "estimated_start_time_delta": 0.0,
+      "auto_scheduled": true,
+      "infrastructure_document_id": null,
+      "infrastructure_pid": null,
+      "created_by": {
+        "id": "1b551974-c975-4bbb-a87a-08a24bb125fb",
+        "type": "SCHEDULE",
+        "display_value": "IntervalSchedule"
+      },
+      "work_pool_id": null,
+      "work_pool_name": null,
+      "state": {
+        "id": "01a24775-3e48-7328-a84e-174a61970eec",
+        "type": "COMPLETED",
+        "name": "Completed",
+        "timestamp": "2026-12-05T18:26:35.720363Z",
+        "message": null,
+        "data": null,
+        "state_details": {
+          "flow_run_id": "01a2476f-bc13-7a5b-8996-90ee87c57630",
+          "task_run_id": null,
+          "child_flow_run_id": null,
+          "scheduled_time": null,
+          "cache_key": null,
+          "cache_expiration": null,
+          "deferred": null,
+          "untrackable_result": true,
+          "pause_timeout": null,
+          "pause_reschedule": false,
+          "pause_key": null,
+          "run_input_keyset": null,
+          "refresh_cache": null,
+          "retriable": null,
+          "transition_id": "fddb8617-ce2a-4f41-975f-4113d41d9451",
+          "task_parameters_id": null,
+          "traceparent": null,
+          "deployment_concurrency_lease_id": null
+        }
+      },
+      "job_variables": {}
+    }
+  ]
+}

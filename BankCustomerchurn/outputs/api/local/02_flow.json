@@ -1,0 +1,17 @@
+{
+  "captured_at_utc": "2026-12-05T18:26:39.280189+00:00",
+  "environment": "local",
+  "expected_status": 200,
+  "method": "GET",
+  "url": "http://127.0.0.1:8420/api/flows/896ed7e2-ccf6-4c89-ae8f-53e70163ba6e",
+  "request_body": null,
+  "http_status": 200,
+  "response": {
+    "id": "896ed7e2-ccf6-4c89-ae8f-53e70163ba6e",
+    "created": "2026-12-05T18:20:34.187941Z",
+    "updated": "2026-12-05T18:20:34.187957Z",
+    "name": "telco-churn-analysis",
+    "tags": [],
+    "labels": {}
+  }
+}
